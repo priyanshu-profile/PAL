@@ -4,9 +4,9 @@ This repository contains the dataset and code for our paper titled [Pal to lend 
 ## Code
 The folder PAL contains the code for the proposed PAL architecture.
 
-## MHLCD Dataset Request Access
+## Dataset Request Access
 
-To request access to the datasets, fill out the agreement form [linked here](https://docs.google.com/forms/d/e/1FAIpQLSdPTlICstBthmKUP8vumEps_xaSVNvRPkH32G7e-vlhi5SMtw/viewform)
+The sample datasets are given in Sample_EPE-HLCC.csv and Sample_EPE-enEIH.csv. To request access to the datasets, fill out the agreement form [linked here](https://docs.google.com/forms/d/e/1FAIpQLSdPTlICstBthmKUP8vumEps_xaSVNvRPkH32G7e-vlhi5SMtw/viewform)
 
 ## Citations
 
